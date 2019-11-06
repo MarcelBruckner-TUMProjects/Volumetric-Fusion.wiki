@@ -1,2 +1,3 @@
-- Had to build OpenCV and corresponding contrib modules following [Installing OpenCV with modules](https://putuyuwono.wordpress.com/2015/04/23/building-and-installing-opencv-3-0-on-windows-7-64-bit/)
-- Added Dependencies: opencv_aruco412d.lib;opencv_core412d.lib;opencv_highgui412d.lib;opencv_imgproc412d.lib;
+- Build OpenCV and corresponding contrib modules following [Installing OpenCV with modules](https://putuyuwono.wordpress.com/2015/04/23/building-and-installing-opencv-3-0-on-windows-7-64-bit/)
+- Regarding Step 4.2: Creating OpenCV Project Property Sheet:
+  - Use  `VolumetricFusion/VolumetricFusion/OPENCV3_DEBUG .props`
