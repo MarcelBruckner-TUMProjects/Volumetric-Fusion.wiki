@@ -1,0 +1,4 @@
+- Variables in camelCase
+- Methods in camelCase
+- Namespaces with_underscores
+- Classes in upper CamelCase
